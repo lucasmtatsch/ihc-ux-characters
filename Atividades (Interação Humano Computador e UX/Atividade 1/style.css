@@ -1,0 +1,59 @@
+@font-face {
+    font-family: 'Persona';
+    src: url('fonte/Persona5MenuFontPrototype-Regular.ttf');
+}
+body {
+    margin: 0;
+    background-color: black;
+    font-family: 'Persona';
+    color: white;
+        overflow: hidden;
+
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    margin: auto;
+}
+
+.bg {
+    width: 80%;
+    display: block;
+    margin-left: auto;
+}
+
+.fala {
+    position: absolute;
+
+    top: 7.5%;
+    right: 8%;
+
+    width: 6%;
+    font-size: 3vw;
+    text-align: center;
+
+    transform: translate(-50%, -50%);
+}
+
+.titulo {
+    position: absolute;
+
+    top: 1%;
+    left: 2%;
+
+    width: 30%;
+    font-size: 2vw;
+    color: #cacaca;
+    line-height: 1.5;
+}
+.info {
+    position: absolute;
+
+    top: 15%;
+    left: 2%;
+
+    width: 30%;
+    font-size: 2vw;
+    color: #cacaca
+}

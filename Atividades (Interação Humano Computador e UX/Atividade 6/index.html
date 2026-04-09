@@ -1,0 +1,57 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="slyle.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="titulo">Phantom Quiz</div>
+
+        <form id="quiz">
+
+            <!-- Pergunta 1 -->
+            <div class="pergunta">
+                <p>1. Quem é o líder dos Phantom Thieves?</p>
+
+                <label><input type="radio" name="q1" value="errado"> Oracle</label><br>
+                <label><input type="radio" name="q1" value="correto"> Joker</label><br>
+                <label><input type="radio" name="q1" value="errado"> Queen</label>
+            </div>
+
+            <!-- Pergunta 2 -->
+            <div class="pergunta">
+                <p>2. O que é Morgana?</p>
+
+                <label><input type="radio" name="q2" value="correto"> Uma criatura do metaverso</label><br>
+                <label><input type="radio" name="q2" value="errado"> Um Gato</label><br>
+                <label><input type="radio" name="q2" value="errado"> Uma sombra</label>
+                
+            </div>
+
+            <!-- Pergunta 3 -->
+            <div class="pergunta">
+                <p>3. Quem morre no dia 11 de setembro?</p>
+
+                <label><input type="radio" name="q3" value="correto"> Kobayakawa</label><br>
+                <label><input type="radio" name="q3" value="errado"> Laurence Watkins</label><br>
+                <label><input type="radio" name="q3" value="errado"> Okumura</label>
+            </div>
+
+                <div class="area-resultado">
+                   <button type="button" onclick="verificar()">Enviar</button>
+                <div id="resultado"></div>
+</div>
+
+        </form>
+
+      
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+@font-face {
+    font-family: 'Persona';
+    src: url('fonte/Persona5MenuFontPrototype-Regular.ttf');
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     
+    justify-content: center; 
+    height: 90vh;            
+}
+
+body{
+    font-family: Persona;
+}
+
+.botao-box {
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.botao {
+    width: 400px; 
+}
+
+.texto-botao {
+    font-size: 5vw;
+}
+
+.botao:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+

@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'Persona';
+    src: url('fonte/Persona5MenuFontPrototype-Regular.ttf');
+}
+
+.container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* horizontal */
+    justify-content: center; /* vertical */
+    margin: auto;
+
+
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+body{
+    font-family: Persona;
+}
+.Phansite {
+    background: none;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+body {
+    background: #ad0b11;
+}
+
+.bg {
+    width: 100%; 
+    display: block;
+    margin: auto; 
+    position: relative;
+    z-index: 5;
+}
+
+.titulo {
+    font-size: 5vw;
+    position: absolute;
+    width: 50%;
+    display: block;
+    top: 60%;
+    left: 72%;
+    z-index: 9;
+    
+}
+
+
+.botao-sim-box{
+    font-size: 3vw;
+    color: white;
+    position: absolute;
+    top: 60%;
+    left: 37%;
+    display: block;
+    z-index: 9;
+}
+
+.botao-nao-box{
+    font-size: 3vw;
+    color: white;
+    position: absolute;
+    top: 60%;
+    left: 56%;
+    display: block;
+    z-index: 9;
+}
+
+.pergunta{
+    font-size: 2.8vw;
+    color: white;
+    position: absolute;
+    top: 14%;
+    left: 24%;
+    display: block;
+    z-index: 9;
+}
+
+.pontuacao{
+    font-size: 2.8vw;
+    color: black;
+    position: absolute;
+    top: 23%;
+    left: 38%;
+    display: block;
+    z-index: 9;
+}

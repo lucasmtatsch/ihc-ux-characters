@@ -1,0 +1,110 @@
+@font-face {
+    font-family: 'Persona';
+    src: url('fonte/Persona5MenuFontPrototype-Regular.ttf');
+}
+
+.container {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+body {
+    margin: 0;
+    font-family: 'Persona';
+    background-color: #b90506;
+}
+
+.logo{
+    width: 100px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
+.logo-nome{
+    font-size: 2vw;
+    color: white;
+    
+}
+
+.icones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 100%;
+    justify-content: center;
+    width: 90%;
+    margin-top: 50px;
+}
+
+.icone img {
+    width: 100%;
+}
+
+.icone {
+    border: 3px solid gold;
+    box-shadow: 0 0 10px gold;
+    
+}
+
+.icone:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+#popup {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+
+    justify-content: center;
+    align-items: center;
+}   
+
+#caixa {
+    background-color: black;
+    padding: 20px;
+    border: 2px solid gold;
+    color: white;
+}
+
+#fechar {
+    cursor: pointer;
+    float: right;
+    font-size: 20px;
+}
+#nome {
+    font-size: 50px;
+    color: white;
+
+    text-shadow: 
+        2px 2px 0 black,
+        -2px -2px 0 black,
+        2px -2px 0 black,
+        -2px 2px 0 black;
+
+    margin-bottom: 10px;
+}
+
+#descricao {
+    font-size: 40px;
+    color: white;
+
+    text-shadow: 
+        1px 1px 0 black,
+        -1px -1px 0 black;
+
+    max-width: 600px;
+    line-height: 1.5;
+}
+
+#caixa {
+    text-align: center;
+}
